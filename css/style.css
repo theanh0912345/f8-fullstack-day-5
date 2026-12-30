@@ -44,3 +44,55 @@ ul{
 .work h5{
     margin-bottom: 0;
 }
+/* menu */
+.menu ul
+{
+    list-style-type: none;
+    background-color: #3e5cca;
+    font-size: 0;
+    padding: 0 40px;
+}
+
+.menu ul li{
+    display: inline-block;
+}
+.menu ul li a{
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+.active{
+    background-color: white;
+}
+ .menu .active a {
+    color: black;
+}
+.menucon{
+    display: none;
+
+}
+.menucon ul {
+    background-color: white;
+}
+.menucon ul li{
+    display: block;
+}
+.menucon ul li a{
+    display: inline;
+    color: black;
+}
+.menunho:hover{
+    background-color: white;
+}
+.menunho:hover a{ 
+    color: black;
+}
+.menunho:hover .menucon{
+    display: block;
+    background-color: white;
+}
+.menunho:hover .menucon ul li a{
+    color: black;
+}
