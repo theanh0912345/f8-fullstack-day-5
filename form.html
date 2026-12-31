@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Register</title>
+</head>
+<body >
+    
+    <form action="" autocomplete="off">
+        <div class="form" >
+            <h2>Rigester</h2>
+            <div class="form-label">
+                <label for="form-name">Display Name
+                </label>
+                    <input type="text" spellcheck="false" id="form-name" placeholder="Display Name...">
+            </div>
+            <div class="form-label">
+                <label for="form-email">Email</label>
+                <input type="email" spellcheck="false" id="form-email" placeholder="Email...">
+
+            </div>
+            <div class="form-label">
+                <label for="form-phone">Phone Number
+                </label>
+                    <input type="number" spellcheck="false" id="form-phone" placeholder="Phone Number...">
+            </div>
+            <div class="form-label">
+                <label for="form-pass">Password
+                </label>
+                    <input type="password" spellcheck="false" id="form-pass" placeholder="Password...">
+            </div>
+            <div class="form-label">
+                <label for="form-pass-confirm">Confirm Password
+                </label>
+                    <input type="password" spellcheck="false" id="form-pass-confirm" placeholder="Confirm Password...">
+            </div>
+            <div class="form-label">Gender
+                <label class="gender">
+                    <input type="radio" name="Gender" value="male">Male
+                </label>
+                <label class="gender">
+                    <input type="radio" name="Gender" value="Female">Female
+                </label>
+                <label class="gender">
+                    <input type="radio" name="Gender" value="Other">Other
+                </label>
+            </div>
+            <div class="form-label">Date of Birth
+                <label >
+                    <input type="date" >
+                </label>
+            </div>
+            <div class="form-label">
+                <label for="form-address">Address
+                </label>
+                    <input type="text" spellcheck="false" id="form-address" placeholder="Address...">
+            </div>
+            <div class="form-label">
+                <label for="form-picture" >Profile picture
+                    <input type="file" id="form-picture" accept="image/*">
+                    <img  src="avatar-placeholder.webp" alt="" width="100px">
+                </label>
+            </div>
+            <div class="form-label">Communication Preferences
+                <label for="form-Newsletter">
+                    <input type="checkbox" id="form-Newsletter" name="Newsletter" >Subscribe to Newsletter
+                </label>
+                 <label for="form-Emails">
+                    <input type="checkbox" id="form-Emails" name="Emails">Receive Promotional Emails
+                </label>
+                 <label for="form-Updates">
+                    <input type="checkbox" id="form-Updates" name="Updates" >Get Product Updates
+                </label>
+            </div>
+            <div class="btn">
+                    <button class="btn-submit">submit</button>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
